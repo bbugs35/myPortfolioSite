@@ -11,8 +11,13 @@ export function NavBar({ active, onNav }) {
       }}
     >
       <div className="max-w-5xl mx-auto px-6 flex items-center justify-between h-16 gap-4">
-        {/* Brand mark */}
-        <div className="flex items-center gap-2.5 font-semibold shrink-0">
+        {/* Brand mark — click to jump back to top */}
+        <button
+          type="button"
+          onClick={() => onNav("hero")}
+          className="flex items-center gap-2.5 font-semibold shrink-0 bg-transparent border-0 p-0 cursor-pointer transition-opacity duration-150 hover:opacity-80"
+          aria-label="Scroll to top"
+        >
           <div
             className="w-9 h-9 rounded-lg flex items-center justify-center font-mono text-xs font-bold text-white"
             style={{ background: "var(--navy)" }}
@@ -22,7 +27,7 @@ export function NavBar({ active, onNav }) {
           <span className="text-sm hidden sm:inline" style={{ color: "var(--ink)" }}>
             Bharath Kunamneni
           </span>
-        </div>
+        </button>
 
         {/* Nav links */}
         <div className="flex gap-0.5 overflow-x-auto" style={{ scrollbarWidth: "none" }}>

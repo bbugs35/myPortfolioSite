@@ -28,10 +28,14 @@ export function RoadmapBar({ segments, hoveredCode, onHover, onSegmentClick }) {
           >
             {current && (
               <span
-                className="absolute right-2 font-mono text-xs font-bold"
+                className="absolute left-2 font-mono text-xs font-bold flex items-center gap-1"
                 style={{ top: "-22px", color: "var(--amber)" }}
               >
-                NOW →
+                <span
+                  className="w-1.5 h-1.5 rounded-full"
+                  style={{ background: "var(--amber)", animation: "pulseDot 2.2s ease-in-out infinite" }}
+                />
+                NOW
               </span>
             )}
             {seg.width > 10 && (

@@ -21,8 +21,8 @@ export function RoadmapSection() {
           <SectionHeader
             n="02"
             eyebrow="Career Timeline"
-            title="A decade of frontend, sized by tenure"
-            subtitle="Each segment is one engagement, scaled to its duration in months. Click a segment or card to jump to that role."
+            title="A decade of shipping frontend at scale"
+            subtitle="Each segment is one engagement, sized to its duration. Click a segment or card to jump straight to that role."
           />
         </Reveal>
 

@@ -11,7 +11,7 @@ export function SkillsSection() {
             n="04"
             eyebrow="Core Skills"
             title="Tech stack & tooling"
-            subtitle="Organised by layer — the way real frontend work is divided."
+            subtitle="The tools I reach for daily, organized the way real frontend work is actually divided."
           />
         </Reveal>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">

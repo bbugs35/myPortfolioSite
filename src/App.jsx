@@ -1,4 +1,3 @@
-import { useCallback } from "react";
 import { NavBar } from "./components/layout/NavBar";
 import { HeroSection } from "./sections/HeroSection";
 import { RoadmapSection } from "./sections/RoadmapSection";
@@ -10,15 +9,11 @@ import { useActiveSection } from "./hooks/useActiveSection";
 import "./styles/globals.css";
 
 export default function App() {
-  const active   = useActiveSection();
-  const scrollTo = useCallback((id) => {
-    const el = document.getElementById(id);
-    if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
-  }, []);
+  const [active, navigateTo] = useActiveSection();
 
   return (
     <div className="min-h-screen" style={{ background: "var(--bg)" }}>
-      <NavBar active={active} onNav={scrollTo} />
+      <NavBar active={active} onNav={navigateTo} />
       <HeroSection />
       <RoadmapSection />
       <ExperienceSection />

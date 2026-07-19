@@ -10,8 +10,8 @@ export function ExperienceSection() {
           <SectionHeader
             n="03"
             eyebrow="Experience"
-            title="Engagements"
-            subtitle="Most recent first. Stack tags show primary technologies used on each engagement."
+            title="Where I've made an impact"
+            subtitle="Most recent first — with the stack I used to get it done on each engagement."
           />
         </Reveal>
         {EXPERIENCES.map((exp, i) => (

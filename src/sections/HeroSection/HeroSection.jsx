@@ -34,11 +34,7 @@ export function HeroSection() {
             {PROFILE.role}
           </p>
           <p className="max-w-2xl mb-7 leading-relaxed text-base" style={{ color: "var(--ink-soft)" }}>
-            Senior Frontend Engineer with{" "}
-            <strong style={{ color: "var(--ink)" }}>10+ years</strong> of experience building
-            scalable web applications and leading frontend initiatives for global products.
-            Experienced in collaborating with cross-functional teams to deliver maintainable,
-            high-quality solutions that improve both user and business outcomes.
+            {PROFILE.summary}
           </p>
 
           {/* Quick contacts */}

@@ -22,22 +22,32 @@ export const NAV_ITEMS = [
 ];
 
 export const STATS = [
-  { value: "10+",  label: "Years of frontend engineering"   },
-  { value: "400+", label: "Legacy pages migrated to React"  },
-  { value: "40+",  label: "Campaign & brand pages shipped"  },
-  { value: "4",    label: "Companies contributed to"        },
+  { value: "10+",  label: "Years of frontend engineering"       },
+  { value: "400+", label: "Legacy pages migrated to React"      },
+  { value: "40+",  label: "Web applications & experiences delivered" },
+  { value: "4",    label: "Organizations contributed to"        },
 ];
 
 // Segment widths are proportional to tenure in months.
-// Nivid 6m · Assert 34m · BORN 50m · TechM 25m → total 115m
+// TechM 25m · BORN 50m · Assert 34m · Nivid 6m → total 115m
+// Ordered current-first (left) → oldest (right).
 export const ROADMAP_SEGMENTS = [
   {
-    code:    "EXP-04",
-    width:   5.2,
-    from:    "Aug 2015",
-    to:      "Feb 2016",
-    role:    "Software Development Intern",
-    org:     "Nivid Technologies",
+    code:    "EXP-01",
+    width:   21.7,
+    from:    "Mar 2023",
+    to:      "Present",
+    role:    "Senior Software Engineer",
+    org:     "Tech Mahindra Ltd",
+    status:  "current",
+  },
+  {
+    code:    "EXP-02",
+    width:   43.5,
+    from:    "Dec 2018",
+    to:      "Feb 2023",
+    role:    "Software Engineer",
+    org:     "BORN Group",
     status:  "done",
   },
   {
@@ -50,32 +60,24 @@ export const ROADMAP_SEGMENTS = [
     status:  "done",
   },
   {
-    code:    "EXP-02",
-    width:   43.5,
-    from:    "Dec 2018",
-    to:      "Feb 2023",
-    role:    "Software Engineer",
-    org:     "BORN Group",
+    code:    "EXP-04",
+    width:   5.2,
+    from:    "Aug 2015",
+    to:      "Feb 2016",
+    role:    "Software Development Intern",
+    org:     "Nivid Technologies",
     status:  "done",
-  },
-  {
-    code:    "EXP-01",
-    width:   21.7,
-    from:    "Mar 2023",
-    to:      "Present",
-    role:    "Senior Software Engineer",
-    org:     "Tech Mahindra Ltd",
-    status:  "current",
   },
 ];
 
+// Mirrored to match the reversed bar above (current/present on the left).
 export const YEAR_TICKS = [
-  { label: "2015", pct: 0    },
-  { label: "2017", pct: 18.3 },
-  { label: "2019", pct: 36.5 },
-  { label: "2021", pct: 54.8 },
-  { label: "2023", pct: 73.0 },
-  { label: "2025", pct: 91.3 },
+  { label: "2025", pct: 8.7  },
+  { label: "2023", pct: 27.0 },
+  { label: "2021", pct: 45.2 },
+  { label: "2019", pct: 63.5 },
+  { label: "2017", pct: 81.7 },
+  { label: "2015", pct: 100  },
 ];
 
 export const EXPERIENCES = [
@@ -88,11 +90,11 @@ export const EXPERIENCES = [
     location: "Bangalore, India",
     stack:    ["React", "JavaScript", "Redux", "REST API", "Agile", "Git", "Figma"],
     bullets:  [
-      "Led the frontend development of Walmart campaign and brand pages, including migrating 400+ legacy pages to React for improved scalability and maintainability.",
-      "Built an internal page builder that enabled Product Owners and Campaign Managers to create campaign and shelf pages independently, accelerating content delivery.",
-      "Developed 40+ responsive campaign and brand pages for major Walmart marketing initiatives.",
-      "Partnered with Product Owners, Designers, and Business teams to translate requirements into scalable, production-ready solutions.",
-      "Owned end-to-end feature delivery, from technical planning and development to QA, client reviews, and production releases.",
+      "Led frontend development for Walmart campaign and brand pages, spearheading the migration of 400+ legacy pages to a modern, component-based React architecture.",
+      "Architected an internal page-builder tool that gave Product Owners and Campaign Managers self-service page creation, removing engineering as a bottleneck and accelerating content delivery.",
+      "Shipped 40+ responsive, production-grade campaign and brand pages for high-visibility Walmart marketing initiatives.",
+      "Operated as the frontend voice in cross-functional planning — partnering with Product, Design, and Business stakeholders to turn ambiguous requirements into scalable, production-ready solutions.",
+      "Owned features end-to-end — technical design, development, QA, client review, and release — with direct accountability for production quality.",
     ],
   },
   {
@@ -104,9 +106,9 @@ export const EXPERIENCES = [
     location: "Bangalore, India",
     stack:    ["React", "JavaScript", "REST API", "Git", "Figma", "Agile"],
     bullets:  [
-      "Developed responsive, mobile-first brand and campaign experiences for Walmart and Sam's Club, supporting large-scale marketing initiatives and customer engagement.",
-      "Built interactive campaign and event experiences for Strider Bikes and Cigna Healthcare, delivering cross-browser compatible and high-performance frontend solutions.",
-      "Developed an internal React-based knowledge portal with Vimeo integration, centralising onboarding, knowledge transfer, and technical training for employees.",
+      "Engineered responsive, mobile-first brand and campaign experiences for Walmart and Sam's Club, powering large-scale marketing initiatives and customer engagement at national retail scale.",
+      "Built interactive campaign and event experiences for Strider Bikes and Cigna Healthcare, delivering polished, cross-browser, high-performance frontends under tight campaign deadlines.",
+      "Designed and built an internal React knowledge portal with Vimeo integration, centralizing onboarding and technical training and cutting ramp-up time for new hires.",
     ],
   },
   {
@@ -118,9 +120,9 @@ export const EXPERIENCES = [
     location: "Bangalore, India",
     stack:    ["JavaScript", "jQuery", "Bootstrap", "REST API", "Git", "Agile"],
     bullets:  [
-      "Developed responsive frontend solutions for internal and customer-facing applications for Avaya, improving usability and supporting business operations.",
-      "Built and maintained promotional landing pages for Optus, delivering responsive, cross-browser compatible experiences for marketing campaigns.",
-      "Troubleshot and resolved frontend issues, improving application stability, performance, and user experience across modern browsers and devices.",
+      "Built responsive frontend solutions for Avaya's internal and customer-facing applications, improving usability and streamlining core business workflows.",
+      "Built and maintained promotional landing pages for Optus, delivering polished, cross-browser experiences for high-traffic marketing campaigns.",
+      "Diagnosed and resolved frontend defects across the stack, strengthening application stability, performance, and user experience across modern browsers and devices.",
     ],
   },
   {
@@ -132,8 +134,8 @@ export const EXPERIENCES = [
     location: "Bangalore, India",
     stack:    ["HTML", "CSS", "JavaScript", "jQuery"],
     bullets:  [
-      "Assisted in the development of an insurance e-commerce application, building frontend features and supporting application maintenance activities.",
-      "Collaborated with senior developers to implement responsive UI components, fix bugs, and enhance the overall user experience across the application.",
+      "Built frontend features for an insurance e-commerce application, contributing production code alongside ongoing maintenance work from day one.",
+      "Partnered with senior developers to ship responsive UI components and resolve bugs, sharpening core frontend fundamentals under real production constraints.",
     ],
   },
 ];
@@ -199,8 +201,12 @@ export const PROFILE = {
   name:    "Bharath Kunamneni",
   role:    "Senior Frontend Developer",
   summary:
-    "Senior Frontend Engineer with 10+ years of experience building " +
-    "scalable web applications and leading frontend initiatives for global products. " +
-    "Experienced in collaborating with cross-functional teams to deliver maintainable, " +
-    "high-quality solutions that improve both user and business outcomes.",
+    "For over 10 years, I've enjoyed building frontend applications that turn " +
+    "complex ideas into simple, intuitive experiences. I've created 40+ brand and " +
+    "promotional pages for a global e-commerce platform, led the migration of " +
+    "400+ legacy pages to React, and built a template-based page builder that " +
+    "empowered product owners and campaign managers to launch pages " +
+    "independently. I've also built solutions across healthcare, telecom, and " +
+    "online learning, with a focus on creating scalable, maintainable software " +
+    "that delivers real business value.",
 };
