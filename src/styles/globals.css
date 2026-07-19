@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg:          #f4f6f8;
+  --surface:     #ffffff;
+  --surface-alt: #eaeef1;
+  --ink:         #102a36;
+  --ink-soft:    #54656f;
+  --ink-faint:   #8b9aa2;
+  --line:        #dbe2e6;
+  --teal:        #0e8c84;
+  --teal-deep:   #0a6e67;
+  --teal-tint:   #e3f3f1;
+  --amber:       #df9d3a;
+  --amber-tint:  #fbecd4;
+  --navy:        #0f2937;
+  --code-bg:     #1e293b;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: 'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif;
+  background: var(--bg);
+}
+
+@keyframes pulseDot {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.3; }
+}
+
+@keyframes pulseSegment {
+  0%, 100% { box-shadow: none; }
+  50%       { box-shadow: inset 0 0 16px rgba(255,255,255,0.28); }
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
