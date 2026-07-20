@@ -15,9 +15,9 @@ export default function App() {
     <div className="min-h-screen" style={{ background: "var(--bg)" }}>
       <NavBar active={active} onNav={navigateTo} />
       <HeroSection />
+      <SkillsSection />
       <RoadmapSection />
       <ExperienceSection />
-      <SkillsSection />
       <EducationSection />
       <ContactSection />
     </div>

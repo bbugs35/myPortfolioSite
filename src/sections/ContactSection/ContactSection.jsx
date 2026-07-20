@@ -85,7 +85,7 @@ export function ContactSection() {
           className="mt-10 pt-5 flex flex-wrap justify-between gap-2 font-mono text-xs"
           style={{ borderTop: "1px solid rgba(255,255,255,0.1)", color: "rgba(234,241,241,0.38)" }}
         >
-          <span>{"// 4 engagements · 10+ years · 400+ pages shipped"}</span>
+          <span>{"// export default FrontendEngineer;"}</span>
           <span>Open to new challenges</span>
         </div>
       </div>

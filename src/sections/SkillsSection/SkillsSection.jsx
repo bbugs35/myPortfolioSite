@@ -8,7 +8,7 @@ export function SkillsSection() {
       <div className="max-w-5xl mx-auto px-6">
         <Reveal>
           <SectionHeader
-            n="04"
+            n="02"
             eyebrow="Core Skills"
             title="Tech stack & tooling"
             subtitle="The tools I reach for daily, organized the way real frontend work is actually divided."

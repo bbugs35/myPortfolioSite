@@ -14,18 +14,18 @@ import {
 
 export const NAV_ITEMS = [
   { id: "hero",       n: "01", label: "Summary"    },
-  { id: "roadmap",    n: "02", label: "Timeline"   },
-  { id: "experience", n: "03", label: "Experience" },
-  { id: "skills",     n: "04", label: "Skills"     },
+  { id: "skills",     n: "02", label: "Skills"     },
+  { id: "roadmap",    n: "03", label: "Timeline"   },
+  { id: "experience", n: "04", label: "Experience" },
   { id: "education",  n: "05", label: "Education"  },
   { id: "contact",    n: "06", label: "Contact"    },
 ];
 
 export const STATS = [
-  { value: "10+",  label: "Years of frontend engineering"       },
-  { value: "400+", label: "Legacy pages migrated to React"      },
-  { value: "40+",  label: "Web applications & experiences delivered" },
-  { value: "4",    label: "Organizations contributed to"        },
+  { value: "10+",  label: "Years of frontend engineering"  },
+  { value: "40+",  label: "Web apps & experiences delivered" },
+  { value: "400+", label: "Legacy pages migrated to React"  },
+  { value: "4",    label: "Organizations contributed to"    },
 ];
 
 // Segment widths are proportional to tenure in months.
@@ -120,7 +120,7 @@ export const EXPERIENCES = [
     location: "Bangalore, India",
     stack:    ["JavaScript", "jQuery", "Bootstrap", "REST API", "Git", "Agile"],
     bullets:  [
-      "Built responsive frontend solutions for Avaya's internal and customer-facing applications, improving usability and streamlining core business workflows.",
+      "Built responsive frontend solutions for Avaya's internal and customer-facing applications.",
       "Built and maintained promotional landing pages for Optus, delivering polished, cross-browser experiences for high-traffic marketing campaigns.",
       "Diagnosed and resolved frontend defects across the stack, strengthening application stability, performance, and user experience across modern browsers and devices.",
     ],
@@ -134,7 +134,7 @@ export const EXPERIENCES = [
     location: "Bangalore, India",
     stack:    ["HTML", "CSS", "JavaScript", "jQuery"],
     bullets:  [
-      "Built frontend features for an insurance e-commerce application, contributing production code alongside ongoing maintenance work from day one.",
+      "Built frontend features for an insurance e-commerce application and contributed to its ongoing development and maintenance.",
       "Partnered with senior developers to ship responsive UI components and resolve bugs, sharpening core frontend fundamentals under real production constraints.",
     ],
   },

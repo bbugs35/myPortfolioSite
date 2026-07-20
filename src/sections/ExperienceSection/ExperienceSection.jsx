@@ -8,7 +8,7 @@ export function ExperienceSection() {
       <div className="max-w-5xl mx-auto px-6">
         <Reveal>
           <SectionHeader
-            n="03"
+            n="04"
             eyebrow="Experience"
             title="Where I've made an impact"
             subtitle="Most recent first — with the stack I used to get it done on each engagement."

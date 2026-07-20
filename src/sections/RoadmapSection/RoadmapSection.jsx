@@ -19,7 +19,7 @@ export function RoadmapSection() {
       <div className="max-w-5xl mx-auto px-6">
         <Reveal>
           <SectionHeader
-            n="02"
+            n="03"
             eyebrow="Career Timeline"
             title="A decade of shipping frontend at scale"
             subtitle="Each segment is one engagement, sized to its duration. Click a segment or card to jump straight to that role."
