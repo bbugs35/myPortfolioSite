@@ -194,7 +194,7 @@ export const HERO_CONTACTS = [
   { href: "tel:+919066818774",                        Icon: Phone,    label: "+91 90668 18774"    },
   { href: "https://linkedin.com/in/bharathkunamneni", Icon: Linkedin, label: "linkedin.com/in/bharathkunamneni" },
   { href: "https://bharathkunamneni.com",              Icon: Globe,    label: "bharathkunamneni.com" },
-  { href: null,                                       Icon: MapPin,   label: "Bangalore, India" },
+  /* { href: null,                                       Icon: MapPin,   label: "Bangalore, India" }, */
 ];
 
 export const PROFILE = {
