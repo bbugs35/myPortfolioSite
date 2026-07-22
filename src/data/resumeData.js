@@ -7,9 +7,9 @@ import {
   Code2,
   Layers,
   Database,
-  CheckSquare,
-  Wrench,
   GitBranch,
+  Workflow,
+  Sparkles,
 } from "lucide-react";
 
 export const NAV_ITEMS = [
@@ -93,8 +93,8 @@ export const EXPERIENCES = [
       "Led frontend development for Walmart campaign and brand pages, spearheading the migration of 400+ legacy pages to a modern, component-based React architecture.",
       "Architected an internal page-builder tool that gave Product Owners and Campaign Managers self-service page creation, removing engineering as a bottleneck and accelerating content delivery.",
       "Shipped 40+ responsive, production-grade campaign and brand pages for high-visibility Walmart marketing initiatives.",
-      "Operated as the frontend voice in cross-functional planning — partnering with Product, Design, and Business stakeholders to turn ambiguous requirements into scalable, production-ready solutions.",
-      "Owned features end-to-end — technical design, development, QA, client review, and release — with direct accountability for production quality.",
+      "Represented the frontend team in cross-functional planning, collaborating with Product, Design, and Business stakeholders to deliver scalable, production-ready solutions from evolving requirements.",
+      "Owned features end-to-end, from technical design and development to QA, client review, and production release, ensuring high-quality deliverables.",
     ],
   },
   {
@@ -143,33 +143,33 @@ export const EXPERIENCES = [
 export const SKILL_GROUPS = [
   {
     Icon:   Code2,
-    title:  "Frontend",
-    skills: ["React", "TypeScript", "JavaScript (ES6+)", "HTML5 & CSS3", "Tailwind CSS", "Responsive Web Dev", "jQuery"],
+    title:  "Languages",
+    skills: ["JavaScript (ES6+)", "TypeScript", "HTML5 & CSS3"],
   },
   {
     Icon:   Layers,
-    title:  "State Management",
-    skills: ["Redux", "Context API"],
+    title:  "Frontend",
+    skills: ["React.js", "Redux Toolkit", "Context API", "React Router", "Tailwind CSS", "CSS Modules", "Bootstrap", "Material UI", "Responsive Web Design"],
   },
   {
     Icon:   Database,
-    title:  "APIs & Data",
-    skills: ["REST API", "GraphQL"],
-  },
-  {
-    Icon:   CheckSquare,
-    title:  "Testing",
-    skills: ["Manual Testing", "Playwright"],
-  },
-  {
-    Icon:   Wrench,
-    title:  "Tools",
-    skills: ["Git", "Figma", "Jira & Workfront"],
+    title:  "APIs & Build Tools",
+    skills: ["REST APIs", "GraphQL", "Vite", "Webpack", "npm"],
   },
   {
     Icon:   GitBranch,
-    title:  "Methodologies",
-    skills: ["Agile / Scrum"],
+    title:  "Testing & Version Control",
+    skills: ["React Testing Library", "Playwright", "Git", "GitHub"],
+  },
+  {
+    Icon:   Workflow,
+    title:  "Development Practices",
+    skills: ["Agile / Scrum", "CI/CD"],
+  },
+  {
+    Icon:   Sparkles,
+    title:  "Core Expertise",
+    skills: ["Component-Based Architecture", "Performance Optimization", "Cross-Browser Compatibility", "Accessibility (WCAG)", "Responsive Design", "Frontend Architecture"],
   },
 ];
 
@@ -194,7 +194,7 @@ export const HERO_CONTACTS = [
   { href: "tel:+919066818774",                        Icon: Phone,    label: "+91 90668 18774"    },
   { href: "https://linkedin.com/in/bharathkunamneni", Icon: Linkedin, label: "linkedin.com/in/bharathkunamneni" },
   { href: "https://bharathkunamneni.com",              Icon: Globe,    label: "bharathkunamneni.com" },
-  /* { href: null,                                       Icon: MapPin,   label: "Bangalore, India" }, */
+  { href: null,                                       Icon: MapPin,   label: "Bangalore, India" },
 ];
 
 export const PROFILE = {
